@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  TODO(design-system): As the site grows, consider extracting component classes into @layer components.
+*/

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Systems Engineer Portfolio</title>
+    <meta name="description" content="Systems-focused software engineer building local-first AI systems, automation tools, and intelligent infrastructure." />
+
+    <!-- Canonical + SEO placeholders (update domain later) -->
+    <link rel="canonical" href="/" />
+    <meta name="robots" content="index,follow" />
+
+    <!-- Open Graph (minimal) -->
+    <meta property="og:title" content="Systems Engineer Portfolio" />
+    <meta property="og:description" content="Local-first AI systems, automation, and infrastructure." />
+    <meta property="og:type" content="website" />
+
+    <!-- Tailwind via CDN for initial scaffold.
+         TODO: Replace with compiled Tailwind output for max performance (see package.json). -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              ink: {
+                950: '#070A0F',
+                900: '#0B1020',
+                800: '#0F172A'
+              },
+              surface: {
+                1: 'rgba(255,255,255,0.04)',
+                2: 'rgba(255,255,255,0.06)',
+                3: 'rgba(255,255,255,0.08)'
+              },
+              accent: {
+                500: '#60A5FA',
+                600: '#3B82F6'
+              }
+            },
+            boxShadow: {
+              soft: '0 10px 30px rgba(0,0,0,0.35)'
+            }
+          }
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body class="bg-white text-zinc-900 dark:bg-ink-950 dark:text-zinc-100 antialiased">
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <!-- Shared navbar (loaded by JS include) -->
+    <div data-include="components/navbar.html"></div>
+
+    <main id="content">
+      <!-- Homepage sections (loaded by JS include) -->
+      <section data-include="sections/hero.html"></section>
+      <section data-include="sections/about.html"></section>
+      <section data-include="sections/skills.html"></section>
+      <section data-include="sections/featured-projects.html"></section>
+      <section data-include="sections/writing-cta.html"></section>
+      <section data-include="sections/contact-cta.html"></section>
+
+      <!-- FUTURE: Dedicated pages to be implemented later.
+           TODO(blog): Integrate blog system under /future/blog or /blog.
+           TODO(projects): Add projects archive under /future/projects.
+           TODO(experience): Add experience timeline under /future/experience. -->
+    </main>
+
+    <!-- Shared footer (loaded by JS include) -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

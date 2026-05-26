@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Contact — Systems Engineer Portfolio</title>
+    <meta name="description" content="Get in touch about systems engineering, AI infrastructure, and automation." />
+
+    <link rel="canonical" href="/contact.html" />
+    <meta name="robots" content="index,follow" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              ink: { 950: '#070A0F', 900: '#0B1020', 800: '#0F172A' },
+              surface: { 1: 'rgba(255,255,255,0.04)', 2: 'rgba(255,255,255,0.06)', 3: 'rgba(255,255,255,0.08)' },
+              accent: { 500: '#60A5FA', 600: '#3B82F6' }
+            },
+            boxShadow: { soft: '0 10px 30px rgba(0,0,0,0.35)' }
+          }
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body class="bg-white text-zinc-900 dark:bg-ink-950 dark:text-zinc-100 antialiased">
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <div data-include="components/navbar.html"></div>
+
+    <main id="content" class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-14">
+      <header class="mb-10">
+        <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">Contact</h1>
+        <p class="mt-3 text-zinc-300 max-w-2xl">
+          If you’re working on infrastructure, automation, or local-first AI systems, I’d love to hear from you.
+        </p>
+      </header>
+
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="card">
+          <h2 class="text-lg font-semibold">Message (placeholder)</h2>
+          <p class="mt-2 text-sm text-zinc-300">
+            This is a static site scaffold. A form backend can be added later (e.g. Formspree, Netlify Forms, custom endpoint).
+          </p>
+
+          <!-- TODO(contact-form): Wire this to a form provider or serverless endpoint. -->
+          <form class="mt-6 space-y-4" aria-label="Contact form (placeholder)">
+            <div>
+              <label class="label" for="name">Name</label>
+              <input class="input" id="name" name="name" type="text" placeholder="Your name" disabled />
+            </div>
+            <div>
+              <label class="label" for="email">Email</label>
+              <input class="input" id="email" name="email" type="email" placeholder="you@example.com" disabled />
+            </div>
+            <div>
+              <label class="label" for="message">Message</label>
+              <textarea class="input min-h-[120px]" id="message" name="message" placeholder="What are you building?" disabled></textarea>
+            </div>
+            <button class="btn btn-primary" type="button" disabled>Send (disabled)</button>
+          </form>
+        </div>
+
+        <aside class="space-y-6">
+          <div class="card">
+            <h2 class="text-lg font-semibold">Direct</h2>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li>
+                <span class="text-zinc-400">Email:</span>
+                <a class="link" href="mailto:you@example.com">you@example.com</a>
+                <!-- TODO: replace with real email -->
+              </li>
+              <li>
+                <span class="text-zinc-400">GitHub:</span>
+                <a class="link" href="https://github.com/your-handle" target="_blank" rel="noreferrer">github.com/your-handle</a>
+                <!-- TODO: replace with real profile -->
+              </li>
+              <li>
+                <span class="text-zinc-400">LinkedIn:</span>
+                <a class="link" href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noreferrer">linkedin.com/in/your-handle</a>
+                <!-- TODO: replace with real profile -->
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2 class="text-lg font-semibold">What I’m into</h2>
+            <p class="mt-2 text-sm text-zinc-300">
+              AI agents, automation, observability, local-first systems, and pragmatic infrastructure.
+            </p>
+            <p class="mt-3 text-sm text-zinc-300">
+              Prefer async? Send a short note with context + constraints + timeline.
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

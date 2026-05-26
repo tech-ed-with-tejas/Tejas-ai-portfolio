@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.mcpvenv/
+
+# Node
+node_modules/
+
+# Scratch
+.DIR/
+*.log

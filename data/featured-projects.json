@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Local-First Agent Runner",
+    "summary": "A lightweight runner for local AI agents with tool execution, durable logs, and safety rails.",
+    "stack": [
+      "Python",
+      "Linux",
+      "Automation"
+    ],
+    "url": "https://github.com/your-handle/local-agent-runner"
+  },
+  {
+    "title": "Raspberry Pi Infrastructure Kit",
+    "summary": "Opinionated scripts for provisioning, monitoring, and updating Pi-based deployments.",
+    "stack": [
+      "Raspberry Pi",
+      "Docker",
+      "Linux"
+    ],
+    "url": "https://github.com/your-handle/pi-infra-kit"
+  },
+  {
+    "title": "Containerized Home Automation Bridge",
+    "summary": "A small integration layer that connects events, sensors, and automations with clear observability.",
+    "stack": [
+      "Docker",
+      "Python",
+      "Automation"
+    ],
+    "url": "https://github.com/your-handle/automation-bridge"
+  }
+]

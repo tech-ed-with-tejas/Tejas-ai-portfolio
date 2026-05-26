@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* TODO(tailwind-build): Move styles.css primitives into @layer components here when you switch to compiled output. */

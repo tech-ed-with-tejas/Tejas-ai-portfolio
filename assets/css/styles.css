@@ -1,0 +1,172 @@
+/*
+  styles.css
+  - Keep custom CSS minimal; lean on Tailwind utilities.
+  - This file defines a tiny shared system (buttons, cards, inputs) + a11y helpers.
+  - TODO(tailwind-build): When you switch to compiled Tailwind, move these into @layer components.
+*/
+
+:root {
+  /* Light theme defaults */
+  color-scheme: light;
+
+  --card-bg: rgba(0,0,0,0.02);
+  --card-border: rgba(0,0,0,0.08);
+  --card-shadow: 0 10px 30px rgba(0,0,0,0.10);
+
+  --link: #1D4ED8;
+  --link-hover: #1E40AF;
+
+  --navlink: rgba(24,24,27,0.85);
+  --navlink-hover-bg: rgba(0,0,0,0.03);
+  --navlink-hover-border: rgba(0,0,0,0.08);
+
+  --input-bg: rgba(0,0,0,0.02);
+  --input-border: rgba(0,0,0,0.10);
+  --input-text: rgba(24,24,27,0.95);
+}
+
+html.dark {
+  /* Dark theme overrides */
+  color-scheme: dark;
+
+  --card-bg: rgba(255,255,255,0.04);
+  --card-border: rgba(255,255,255,0.10);
+  --card-shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+  --link: #93C5FD;
+  --link-hover: #BFDBFE;
+
+  --navlink: rgba(244,244,245,0.85);
+  --navlink-hover-bg: rgba(255,255,255,0.04);
+  --navlink-hover-border: rgba(255,255,255,0.10);
+
+  --input-bg: rgba(255,255,255,0.04);
+  --input-border: rgba(255,255,255,0.10);
+  --input-text: rgba(244,244,245,0.95);
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 12px;
+  padding: 10px 12px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 10px;
+}
+
+.skip-link:focus {
+  left: 12px;
+  outline: none;
+}
+
+/* Shared primitives */
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  color: inherit;
+  background: transparent;
+}
+.icon-btn:hover {
+  background: var(--navlink-hover-bg);
+  border-color: var(--navlink-hover-border);
+}
+.icon-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(96,165,250,0.20);
+}
+.theme-icon { font-size: 1rem; line-height: 1; }
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+}
+
+.link {
+  color: var(--link);
+  text-decoration: none;
+}
+.link:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.navlink {
+  font-size: 0.95rem;
+  color: var(--navlink);
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+}
+.navlink:hover {
+  background: var(--navlink-hover-bg);
+  border-color: var(--navlink-hover-border);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.12);
+  transition: background 120ms ease, border-color 120ms ease, transform 120ms ease;
+}
+.btn:active { transform: translateY(1px); }
+
+.btn-primary {
+  background: rgba(59,130,246,0.16);
+  border-color: rgba(59,130,246,0.35);
+}
+.btn-primary:hover {
+  background: rgba(59,130,246,0.22);
+  border-color: rgba(59,130,246,0.55);
+}
+
+.btn-secondary {
+  background: rgba(255,255,255,0.04);
+}
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.06);
+  border-color: rgba(255,255,255,0.18);
+}
+
+.label {
+  display: block;
+  font-size: 0.85rem;
+  color: rgba(212,212,216,0.85);
+}
+
+.input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  color: var(--input-text);
+}
+.input:focus {
+  outline: none;
+  border-color: rgba(96,165,250,0.55);
+  box-shadow: 0 0 0 3px rgba(96,165,250,0.16);
+}
+
+.pill {
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  color: inherit;
+}
